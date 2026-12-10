@@ -31,7 +31,7 @@ def compute(request):
     if op == "*":
         return f"RESULT: {fmt(a * b)}"
     if b == 0:                      # op is "/"
-        return "ERROR: Can't devide a number by zero"
+        return "ERROR: Can't divide a number by zero"
     return f"RESULT: {fmt(a / b)}"
 
 

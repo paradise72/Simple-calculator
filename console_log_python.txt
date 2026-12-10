@@ -1,24 +1,24 @@
 [SERVER] Listening on port 5000 ... waiting for client
-[SERVER] Client connected from ('127.0.0.1', 60016)
+[SERVER] Client connected from ('127.0.0.1', 65467)
 [SERVER] Received : 12 * 5
-[SERVER] Sending  : RESULT: 60.0
+[SERVER] Sending  : RESULT: 60
 [SERVER] Received : 100 / 8
 [SERVER] Sending  : RESULT: 12.5
 [SERVER] Received : 7 - 20
-[SERVER] Sending  : RESULT: -13.0
+[SERVER] Sending  : RESULT: -13
 [SERVER] Received : 5 / 0
-[SERVER] Sending  : ERROR: division by zero
+[SERVER] Sending  : ERROR: Can't divide a number by zero
 [SERVER] Received : QUIT
 [SERVER] Client disconnected. Shutting down.
 [CLIENT] Connected to localhost:5000
 [CLIENT] Enter expression (e.g. 12 * 5) or QUIT: [CLIENT] Sending  : 12 * 5
-[CLIENT] Received : RESULT: 60.0
+[CLIENT] Received : RESULT: 60
 [CLIENT] Enter expression (e.g. 12 * 5) or QUIT: [CLIENT] Sending  : 100 / 8
 [CLIENT] Received : RESULT: 12.5
 [CLIENT] Enter expression (e.g. 12 * 5) or QUIT: [CLIENT] Sending  : 7 - 20
-[CLIENT] Received : RESULT: -13.0
+[CLIENT] Received : RESULT: -13
 [CLIENT] Enter expression (e.g. 12 * 5) or QUIT: [CLIENT] Sending  : 5 / 0
-[CLIENT] Received : ERROR: division by zero
+[CLIENT] Received : ERROR: Can't divide a number by zero
 [CLIENT] Enter expression (e.g. 12 * 5) or QUIT: [CLIENT] Sending  : QUIT
 [CLIENT] Received : BYE
 [CLIENT] Done. Connection closed.
